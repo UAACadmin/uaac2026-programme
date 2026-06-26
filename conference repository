@@ -1,0 +1,32 @@
+uaac2026-programme/
+│
+├── app/
+│   ├── schedule/
+│   ├── search/
+│   ├── layout.tsx
+│   └── page.tsx
+│
+├── components/
+│   ├── Header.tsx
+│   ├── DayTabs.tsx
+│   ├── SessionCard.tsx
+│   ├── SessionDetails.tsx
+│   ├── SearchBox.tsx
+│   ├── Footer.tsx
+│   └── LogoBar.tsx
+│
+├── lib/
+│   ├── googleSheets.ts
+│   ├── parser.ts
+│   └── types.ts
+│
+├── public/
+│   ├── uaac-logo.svg
+│   ├── concordia-logo.svg
+│   └── favicon.ico
+│
+├── styles/
+│
+├── README.md
+│
+└── package.json
