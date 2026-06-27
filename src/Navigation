@@ -1,0 +1,17 @@
+export default function Navigation() {
+  return (
+    <nav className="border-b border-gray-200 bg-white">
+      <div className="mx-auto flex max-w-7xl">
+
+        <button className="border-b-4 border-[#8A1538] px-8 py-4 font-semibold text-[#8A1538]">
+          Schedule
+        </button>
+
+        <button className="px-8 py-4 text-gray-600 hover:text-[#8A1538]">
+          Search
+        </button>
+
+      </div>
+    </nav>
+  );
+}
